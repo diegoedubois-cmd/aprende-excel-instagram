@@ -155,7 +155,8 @@
  },
  "_retries": {
   "day05-carrusel": 1,
-  "img-mm01-informe": 1
+  "img-mm01-informe": 1,
+  "img-ch08-errores": 1
  },
  "day03-story2": {
   "status": "publicado",
