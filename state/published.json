@@ -156,7 +156,7 @@
  "_retries": {
   "day05-carrusel": 1,
   "img-mm01-informe": 1,
-  "img-ch08-errores": 1
+  "img-ch08-errores": 2
  },
  "day03-story2": {
   "status": "publicado",
@@ -637,5 +637,11 @@
   "media_id": "18581858950074731",
   "at": "2026-12-10T10:14:42.271458+01:00",
   "facebook_id": "3539108652959901"
+ },
+ "day22-carrusel": {
+  "status": "publicado",
+  "media_id": "18001483220834625",
+  "at": "2026-12-10T14:48:54.415123+01:00",
+  "facebook_id": "1391043200767851_122114546703552037"
  }
 }
