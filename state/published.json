@@ -157,7 +157,7 @@
   "day05-carrusel": 1,
   "img-mm01-informe": 1,
   "img-ch08-errores": 2,
-  "img-mm06-cosita": 1
+  "img-mm06-cosita": 2
  },
  "day03-story2": {
   "status": "publicado",
@@ -662,5 +662,11 @@
   "media_id": "18119815727323736",
   "at": "2026-12-11T10:52:52.453049+01:00",
   "facebook_id": "1853922752535946"
+ },
+ "day19-carrusel": {
+  "status": "publicado",
+  "media_id": "18099456596172644",
+  "at": "2026-12-11T14:39:12.359567+01:00",
+  "facebook_id": "1391043200767851_122114845269552037"
  }
 }
