@@ -157,7 +157,7 @@
   "day05-carrusel": 1,
   "img-mm01-informe": 1,
   "img-ch08-errores": 2,
-  "img-mm06-cosita": 2
+  "img-mm06-cosita": 3
  },
  "day03-story2": {
   "status": "publicado",
@@ -668,5 +668,10 @@
   "media_id": "18099456596172644",
   "at": "2026-12-11T14:39:12.359567+01:00",
   "facebook_id": "1391043200767851_122114845269552037"
+ },
+ "img-mm06-cosita": {
+  "status": "error",
+  "error": "POST 17841413874755929/media_publish -> 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El contenido multimedia no está listo para publicarse. Espera un momento.\",\"error_user_title\":\"No se puede publicar\",\"fbtrace_id\":\"A0L9SMxKHT26nyXnKcPuZ3u\"}}",
+  "at": "2026-12-11T16:38:16.141199+01:00"
  }
 }
