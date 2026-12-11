@@ -673,5 +673,11 @@
   "status": "error",
   "error": "POST 17841413874755929/media_publish -> 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El contenido multimedia no está listo para publicarse. Espera un momento.\",\"error_user_title\":\"No se puede publicar\",\"fbtrace_id\":\"A0L9SMxKHT26nyXnKcPuZ3u\"}}",
   "at": "2026-12-11T16:38:16.141199+01:00"
+ },
+ "extra-avatar05": {
+  "status": "publicado",
+  "media_id": "18032360357955997",
+  "at": "2026-12-11T20:23:02.598846+01:00",
+  "facebook_id": "1503891765214867"
  }
 }
