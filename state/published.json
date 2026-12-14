@@ -159,7 +159,8 @@
   "img-ch08-errores": 2,
   "img-mm06-cosita": 3,
   "img-ch09-horas": 1,
-  "img-ch10-unir": 1
+  "img-ch10-unir": 2,
+  "img-mm07-centimo": 1
  },
  "day03-story2": {
   "status": "publicado",
@@ -723,5 +724,17 @@
   "media_id": "18202236259401254",
   "at": "2026-12-14T02:50:08.248429+01:00",
   "facebook_id": "1684767033000864"
+ },
+ "day26-story1": {
+  "status": "publicado",
+  "media_id": "18121906573810828",
+  "at": "2026-12-14T18:14:51.332514+01:00",
+  "facebook_id": "2367656120748208"
+ },
+ "day26-carrusel": {
+  "status": "publicado",
+  "media_id": "17919574011514982",
+  "at": "2026-12-14T18:15:52.218326+01:00",
+  "facebook_id": "1391043200767851_122115908487552037"
  }
 }
