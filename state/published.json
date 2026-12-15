@@ -160,7 +160,7 @@
   "img-mm06-cosita": 3,
   "img-ch09-horas": 1,
   "img-ch10-unir": 2,
-  "img-mm07-centimo": 1
+  "img-mm07-centimo": 2
  },
  "day03-story2": {
   "status": "publicado",
@@ -736,5 +736,33 @@
   "media_id": "17919574011514982",
   "at": "2026-12-14T18:15:52.218326+01:00",
   "facebook_id": "1391043200767851_122115908487552037"
+ },
+ "img-ch10-unir": {
+  "status": "omitido_por_atraso",
+  "at": "2026-12-15T14:51:35.749136+01:00"
+ },
+ "extra-pov04": {
+  "status": "publicado",
+  "media_id": "18132700243915128",
+  "at": "2026-12-15T14:52:25.789103+01:00",
+  "facebook_id": "1035655472314572"
+ },
+ "day27-story1": {
+  "status": "publicado",
+  "media_id": "18010248158806675",
+  "at": "2026-12-15T14:52:58.294722+01:00",
+  "facebook_id": "1158067130177324"
+ },
+ "img-ch11-descuento": {
+  "status": "publicado",
+  "media_id": "17984594060965282",
+  "at": "2026-12-15T14:53:13.354684+01:00",
+  "facebook_id": "1391043200767851_122116190655552037"
+ },
+ "day27-carrusel": {
+  "status": "publicado",
+  "media_id": "17900342637617099",
+  "at": "2026-12-15T14:54:22.676543+01:00",
+  "facebook_id": "1391043200767851_122116191657552037"
  }
 }
