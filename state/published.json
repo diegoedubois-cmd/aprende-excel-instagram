@@ -160,7 +160,7 @@
   "img-mm06-cosita": 3,
   "img-ch09-horas": 1,
   "img-ch10-unir": 2,
-  "img-mm07-centimo": 2
+  "img-mm07-centimo": 3
  },
  "day03-story2": {
   "status": "publicado",
@@ -764,5 +764,16 @@
   "media_id": "17900342637617099",
   "at": "2026-12-15T14:54:22.676543+01:00",
   "facebook_id": "1391043200767851_122116191657552037"
+ },
+ "img-mm07-centimo": {
+  "status": "error",
+  "error": "POST 17841413874755929/media_publish -> 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El contenido multimedia no está listo para publicarse. Espera un momento.\",\"error_user_title\":\"No se puede publicar\",\"fbtrace_id\":\"AZRbRJmk4VTMdX_uvUIFUVP\"}}",
+  "at": "2026-12-16T07:57:06.925772+01:00"
+ },
+ "day23-reel": {
+  "status": "publicado",
+  "media_id": "18458196532131464",
+  "at": "2026-12-16T07:58:07.182159+01:00",
+  "facebook_id": "1480517160281684"
  }
 }
