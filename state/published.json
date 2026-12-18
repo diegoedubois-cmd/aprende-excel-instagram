@@ -161,7 +161,7 @@
   "img-ch09-horas": 1,
   "img-ch10-unir": 2,
   "img-mm07-centimo": 3,
-  "img-mm08-cierre": 1
+  "img-mm08-cierre": 2
  },
  "day03-story2": {
   "status": "publicado",
@@ -836,5 +836,11 @@
   "media_id": "18106298783645736",
   "at": "2026-12-18T17:11:38.821947+01:00",
   "facebook_id": "1391043200767851_122117084145552037"
+ },
+ "day17-reel": {
+  "status": "publicado",
+  "media_id": "18362470978173619",
+  "at": "2026-12-18T22:05:03.575249+01:00",
+  "facebook_id": "1966984367599510"
  }
 }
